@@ -1,0 +1,19 @@
+name: multicooker_ble_tester
+description: Graphene Square multi-cooker BLE connection tester.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^2.3.9
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

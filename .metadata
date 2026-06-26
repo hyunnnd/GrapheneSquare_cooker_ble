@@ -1,0 +1,11 @@
+version:
+  revision: "manual"
+  channel: "stable"
+
+project_type: app
+
+migration:
+  platforms:
+    - platform: android
+      create_revision: manual
+      base_revision: manual
